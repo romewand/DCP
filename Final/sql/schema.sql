@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS planets (
+    planet_name TEXT PRIMARY KEY NOT NULL CHECK(trim(planet_name) <> ''),
+    host_name TEXT NOT NULL,
+    discovery_method TEXT NOT NULL,
+    discovery_facility TEXT NOT NULL,
+    star_count INTEGER NOT NULL CHECK(star_count >= 0),
+    planet_count INTEGER NOT NULL CHECK(planet_count >= 1),
+    discovery_year INTEGER NOT NULL,
+    controversial_flag INTEGER NOT NULL CHECK(controversial_flag IN (0, 1)),
+    orbital_period_days REAL CHECK(orbital_period_days >= 0),
+    orbital_period_days_qualifier TEXT CHECK(orbital_period_days_qualifier IN ('=', '<', '>')),
+    orbital_period_days_raw TEXT NOT NULL,
+    radius_earth REAL CHECK(radius_earth >= 0),
+    radius_earth_qualifier TEXT CHECK(radius_earth_qualifier IN ('=', '<', '>')),
+    radius_earth_raw TEXT NOT NULL,
+    distance_pc REAL CHECK(distance_pc >= 0),
+    distance_pc_qualifier TEXT CHECK(distance_pc_qualifier IN ('=', '<', '>')),
+    distance_pc_raw TEXT NOT NULL,
+    collected_at_utc TEXT NOT NULL
+);

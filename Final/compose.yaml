@@ -1,0 +1,26 @@
+name: dcp-final
+services:
+  chrome:
+    image: selenium/standalone-chrome:4.54.0-20261124
+    shm_size: 2gb
+
+  airflow:
+    build: .
+    command: standalone
+    working_dir: /opt/project
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/project/dags
+      PYTHONPATH: /opt/project
+      SELENIUM_REMOTE_URL: http://chrome:4444/wd/hub
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - .:/opt/project
+      - airflow_home:/opt/airflow
+    depends_on:
+      - chrome
+
+volumes:
+  airflow_home:

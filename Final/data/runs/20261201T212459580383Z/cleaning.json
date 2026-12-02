@@ -1,0 +1,16 @@
+{
+  "observations": 2859,
+  "duplicates_removed": 2613,
+  "cleaned_records": 246,
+  "missing_measurements": {
+    "orbital_period_days": 28,
+    "radius_earth": 3,
+    "distance_pc": 2
+  },
+  "limited_measurements": {
+    "orbital_period_days": 1,
+    "radius_earth": 0,
+    "distance_pc": 0
+  },
+  "policy": "Retain missing measurements as null; preserve limits and displayed uncertainty text. Conflicting or malformed rows stop the run."
+}

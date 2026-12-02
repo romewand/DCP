@@ -1,0 +1,18 @@
+# Local environment and editor files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.~lock.*#
+~$*
+
+# Earlier source assessment and assignment reference
+assessment/
+Final project_Assignment.pdf
+
+# Keep the report evidence and the current database input
+data/runs/*
+!data/runs/20261201T212459580383Z/
+!data/runs/20261202T074857587977Z/
+data/evidence/*
+!data/evidence/20261201T212459580383Z/

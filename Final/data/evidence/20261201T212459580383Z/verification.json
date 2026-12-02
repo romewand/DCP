@@ -1,0 +1,11 @@
+{
+  "run_folder": "data/runs/20261201T212459580383Z",
+  "dag_run_id": "scheduled__2026-12-01T00:00:00+00:00",
+  "displayed_records": 246,
+  "raw_observations": 2859,
+  "cleaned_records": 246,
+  "stored_records": 246,
+  "stored_values_match_cleaned": true,
+  "discovery_year": 2025,
+  "sqlite_integrity": "ok"
+}

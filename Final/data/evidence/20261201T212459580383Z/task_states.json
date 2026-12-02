@@ -1,0 +1,26 @@
+[
+  {
+    "dag_id": "exoplanet_catalogue",
+    "logical_date": "2026-12-01T00:00:00+00:00",
+    "task_id": "scraping",
+    "state": "success",
+    "start_date": "2026-12-01T21:24:51.241643+00:00",
+    "end_date": "2026-12-01T21:25:55.162653+00:00"
+  },
+  {
+    "dag_id": "exoplanet_catalogue",
+    "logical_date": "2026-12-01T00:00:00+00:00",
+    "task_id": "cleaning",
+    "state": "success",
+    "start_date": "2026-12-01T21:25:55.701477+00:00",
+    "end_date": "2026-12-01T21:25:56.818663+00:00"
+  },
+  {
+    "dag_id": "exoplanet_catalogue",
+    "logical_date": "2026-12-01T00:00:00+00:00",
+    "task_id": "loading",
+    "state": "success",
+    "start_date": "2026-12-01T21:25:57.708491+00:00",
+    "end_date": "2026-12-01T21:25:58.562142+00:00"
+  }
+]
